@@ -3,14 +3,15 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 // import { HooksApp } from './HooksApp'
 //import { TrafficLight } from './01-useState/TrafficLight'
- import {  TrafficLightWithHook } from './02-useEffect/TrafficLightWithHook'
+//  import {  TrafficLightWithHook } from './02-useEffect/TrafficLightWithHook'
+ import { TrafficLightWithEffect } from './02-useEffect/TrafficLightWithEffect'
 
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
 {/* <HooksApp/> */}
 {/* <TrafficLight/> */}
-{/* <TrafficLightWithEffect/> */}
-<TrafficLightWithHook/>
+<TrafficLightWithEffect/>
+{/* <TrafficLightWithHook/> */}
   </StrictMode>,
 )
